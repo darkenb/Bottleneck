@@ -1,0 +1,9 @@
+{
+    "name": "BUG_Bottleneck",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/darkenb/Bottleneck",
+    "description": "Choose up to seven items and see what really holds them back: their production chains are followed from planet to planet to the links that limit it, the most important first (EN/TR/ZH).",
+    "dependencies": [
+        "xiaoye97-BepInEx-5.4.17"
+    ]
+}
